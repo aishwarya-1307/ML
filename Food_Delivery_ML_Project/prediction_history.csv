@@ -1,0 +1,2 @@
+Prediction_Time,Tracking_ID,Distance_km,Weather,Traffic_Level,Time_of_Day,Vehicle_Type,Preparation_Time_min,Courier_Experience_yrs,Predicted_Delivery_Time_min,Estimated_Arrival,Prediction_Status
+2026-12-29 20:09:55,FD-2B75C36C,4.35,Clear,High,Afternoon,Bike,12.5,3.0,29.16,2026-12-29 20:39:05,On Time
